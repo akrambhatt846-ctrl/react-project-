@@ -1,0 +1,281 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+header{
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+
+}
+nav img{
+    height: 80px;
+}
+ ul{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    list-style: none;
+    
+}
+ li a{
+text-decoration: none;
+color: white;
+ }
+ .hero{
+    display: flex;
+ }
+ .pre h1{
+  font-size: 65px; 
+  color: white;
+ }
+ .pre p{
+    font-size: 25px;
+    color: white;
+ }
+ .btn{
+     padding: 15px;
+    border-radius: 20px;
+    border: 0;
+    margin-top: 20px;
+    height: 55px;
+    color: white;
+ }
+ 
+ .btn1{
+
+    background-color: #0A192F;
+    
+ }
+ .btn2{
+    margin-left: 40px;
+    background: transparent;
+    border: 1px solid white;
+    width: 150px;
+ }
+
+ section{
+    margin-top: 100px;
+ }
+ .title{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+
+ }
+ .title-h1{
+    padding: 20px;
+    font-size: 37px;
+}
+.title-p{
+    color: gray;
+    font-size: 20px;
+}
+.features{
+    width: 100%;
+}
+.cards{
+    display: flex;
+    width: 94%;
+    margin: auto;
+    gap: 80px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+}
+.card{
+    height: 250px;
+    width: 290px;
+    
+}
+.card-h{
+margin-top: 20px;
+margin-bottom: 20px;
+}
+.card-p{
+    color: gray;
+}
+.layout{
+    width: 94%;
+    margin: auto;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    background: rgba(128, 128, 128, 0.097);
+   height: 780px;
+    
+}
+.layout h1{
+    font-size: 35px;
+}
+.layout p{
+    color: gray;
+    width: 50%;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.modern{
+
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    height: 100px;
+    margin-bottom: 10px;
+
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+     transition: 0.3s;
+
+}
+.modern:hover{
+    transform: translateY(-8px);
+}
+.first{
+    color: #811ee3;
+}
+.page{
+   gap: 100px;
+    display: flex;
+}
+.modern h2{
+font-size: 20px;
+}
+.modern p{
+font-size: 15px;
+margin-top: 10px;
+width: 100%;
+}
+
+.ui img{
+    display: flex;
+    flex-direction: row;
+    
+    height: 500px;
+}
+.manage{
+    display: flex;
+    flex-direction: column;
+}
+.demos{
+    width: 87%;
+    margin: auto;
+}
+.car{
+    display: flex;
+    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+.cars{
+    height: 240px;
+    border-radius: 20px;
+    width: 300px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(128, 128, 128, 0.101);
+}
+.cars img{
+    height: 140px;
+    border-radius: 10px;
+}
+.project{
+    margin-top: 20px;
+  
+}
+.btnn-group{
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+width: 87%;
+margin: auto;
+gap: 20px;
+
+}
+.btnn{
+    height: 50px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    justify-content: space-around;
+     transition: 0.3s;
+}
+.btnn:hover{
+ transform: translateY(-10px);
+}
+.op{
+    width: 100%;
+    height: 500px;
+    background-color: rgba(128, 128, 128, 0.052) ;
+}
+span{
+    font-size: 20px;
+    font-weight: 700;
+}
+i{
+    color: #811ee3;
+    font-size: 19px;
+
+}
+
+.started{
+    width: 90%;
+    margin: auto;
+
+}
+.started h1{
+    margin-bottom: 15px;
+}
+.started p{
+    color: gray;
+}
+.el{
+    gap: 20px;
+}
+.elt button{
+    width: 100px;
+    height: 40px;
+    border-radius: 7px;
+    border: 0;
+    background-color: #667eea;
+    color: white;
+}
+
+ 
+.get{
+    display: flex;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+    margin-bottom: 90px;
+}
+
+.elt{
+    display: flex;
+    gap: 40px;
+    
+}
+hr{
+    border: solid px black;
+}
+footer{
+width: 95%;
+display: flex;
+justify-content: space-between;
+margin: auto;
+align-items: center;
+}
+
+footer p{
+    color: gray;
+}
